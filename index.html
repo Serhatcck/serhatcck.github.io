@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serhat Çiçek - Mobile Apps</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #888;
+            font-size: 18px;
+        }
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .app-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 30px;
+            text-decoration: none;
+            color: white;
+            transition: transform 0.2s, background 0.2s;
+            display: block;
+        }
+        .app-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.15);
+        }
+        .app-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .app-name {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .app-desc {
+            color: #aaa;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        .app-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            margin-top: 15px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mobile Apps</h1>
+            <p class="subtitle">Serhat Çiçek tarafından geliştirilen uygulamalar</p>
+        </header>
+        
+        <div class="apps-grid">
+            <a href="fatura-analiz/" class="app-card">
+                <div class="app-icon">📄</div>
+                <div class="app-name">Fatura Analiz</div>
+                <p class="app-desc">Yapay zeka ile faturalarınızı saniyeler içinde analiz edin. OCR teknolojisi ile otomatik veri çıkarma.</p>
+                <span class="app-badge">iOS</span>
+            </a>
+            
+            <!-- Gelecekte eklenecek uygulamalar için örnek:
+            <a href="diger-uygulama/" class="app-card">
+                <div class="app-icon">🎮</div>
+                <div class="app-name">Diğer Uygulama</div>
+                <p class="app-desc">Uygulama açıklaması buraya gelecek.</p>
+                <span class="app-badge">iOS</span>
+            </a>
+            -->
+        </div>
+        
+        <footer>
+            © 2026 Serhat Çiçek. Tüm hakları saklıdır.
+        </footer>
+    </div>
+</body>
+</html>
